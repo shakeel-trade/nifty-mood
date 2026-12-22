@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "22 Dec 2026 01:58 IST",
+ "generated_at": "22 Dec 2026 23:47 IST",
  "demo": false,
  "thresholds": {
   "profit": "≥ +50% vs same quarter last year",
@@ -17,8 +17,8 @@
    "name": "Billionbrains Garage Ventures (Groww)",
    "sector": "Financial Services",
    "source": "Watchlist",
-   "price": 246.12,
-   "pe": 54.0,
+   "price": 235.39,
+   "pe": 55.0,
    "criteria": [
     {
      "key": "profit",
@@ -47,13 +47,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹149,205 cr",
+     "value": "₹145,744 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+23% 6m",
+     "value": "+19% 6m",
      "ok": true
     }
    ],
@@ -67,8 +67,8 @@
    "name": "Cupid Ltd",
    "sector": "FMCG",
    "source": "Watchlist",
-   "price": 442.85,
-   "pe": 365.8,
+   "price": 402.9,
+   "pe": 341.4,
    "criteria": [
     {
      "key": "profit",
@@ -97,13 +97,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹58,049 cr",
+     "value": "₹54,176 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+162% 6m",
+     "value": "+124% 6m",
      "ok": true
     }
    ],
@@ -111,67 +111,16 @@
    "known": 6,
    "flagged": true,
    "risks": [
-    "Very high P/E (366)",
-    "Already up 162% in 6 months"
+    "Very high P/E (341)"
    ]
-  },
-  {
-   "ticker": "SCI",
-   "name": "Shipping Corporation of India",
-   "sector": "Services",
-   "source": "Watchlist",
-   "price": 204.47,
-   "pe": 4.8,
-   "criteria": [
-    {
-     "key": "profit",
-     "label": "Profit growth",
-     "value": "+205%",
-     "ok": true
-    },
-    {
-     "key": "revenue",
-     "label": "Revenue growth",
-     "value": "+71%",
-     "ok": true
-    },
-    {
-     "key": "debt",
-     "label": "Debt / equity",
-     "value": "0.24",
-     "ok": true
-    },
-    {
-     "key": "insider",
-     "label": "Promoter / insider",
-     "value": "64%",
-     "ok": true
-    },
-    {
-     "key": "size",
-     "label": "Market cap",
-     "value": "₹9,610 cr",
-     "ok": true
-    },
-    {
-     "key": "trend",
-     "label": "Price trend",
-     "value": "-34% 6m",
-     "ok": false
-    }
-   ],
-   "met": 5,
-   "known": 6,
-   "flagged": true,
-   "risks": []
   },
   {
    "ticker": "ETERNAL",
    "name": "Eternal",
    "sector": "Consumer Services",
    "source": "NIFTY 50",
-   "price": 410.25,
-   "pe": 757.4,
+   "price": 397.95,
+   "pe": 750.8,
    "criteria": [
     {
      "key": "profit",
@@ -200,13 +149,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹369,801 cr",
+     "value": "₹366,622 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+59% 6m",
+     "value": "+51% 6m",
      "ok": true
     }
    ],
@@ -214,15 +163,65 @@
    "known": 6,
    "flagged": false,
    "risks": [
-    "Very high P/E (757)"
+    "Very high P/E (751)"
    ]
+  },
+  {
+   "ticker": "SCI",
+   "name": "Shipping Corporation of India",
+   "sector": "Services",
+   "source": "Watchlist",
+   "price": 232.86,
+   "pe": 5.4,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+205%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+71%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.24",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "64%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹10,847 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-28% 6m",
+     "ok": false
+    }
+   ],
+   "met": 4,
+   "known": 6,
+   "flagged": false,
+   "risks": []
   },
   {
    "ticker": "BSE",
    "name": "BSE Ltd",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 4317.1,
+   "price": 4285.9,
    "pe": 57.3,
    "criteria": [
     {
@@ -252,13 +251,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹174,148 cr",
+     "value": "₹174,063 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+8% 6m",
+     "value": "+6% 6m",
      "ok": true
     }
    ],
@@ -272,7 +271,7 @@
    "name": "Bajaj Auto",
    "sector": "Automobile",
    "source": "NIFTY 50",
-   "price": 10351.0,
+   "price": 10359.0,
    "pe": 22.1,
    "criteria": [
     {
@@ -302,13 +301,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹285,012 cr",
+     "value": "₹284,435 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+3% 6m",
+     "value": "+2% 6m",
      "ok": false
     }
    ],
@@ -322,8 +321,8 @@
    "name": "Coal India",
    "sector": "Oil Gas & Fuels",
    "source": "NIFTY 50",
-   "price": 388.15,
-   "pe": 7.1,
+   "price": 388.35,
+   "pe": 7.2,
    "criteria": [
     {
      "key": "profit",
@@ -352,7 +351,7 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹238,436 cr",
+     "value": "₹239,330 cr",
      "ok": false
     },
     {
@@ -372,8 +371,8 @@
    "name": "Eicher Motors",
    "sector": "Automobile",
    "source": "NIFTY 50",
-   "price": 8411.0,
-   "pe": 38.2,
+   "price": 8362.5,
+   "pe": 38.5,
    "criteria": [
     {
      "key": "profit",
@@ -402,13 +401,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹229,604 cr",
+     "value": "₹229,590 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+11% 6m",
+     "value": "+9% 6m",
      "ok": true
     }
    ],
@@ -422,8 +421,8 @@
    "name": "Federal Bank",
    "sector": "Financial Services",
    "source": "Watchlist",
-   "price": 343.0,
-   "pe": 16.6,
+   "price": 338.0,
+   "pe": 16.5,
    "criteria": [
     {
      "key": "profit",
@@ -452,13 +451,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹83,222 cr",
+     "value": "₹83,519 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+7% 6m",
+     "value": "+5% 6m",
      "ok": true
     }
    ],
@@ -472,8 +471,8 @@
    "name": "HCL Technologies",
    "sector": "Information Technology",
    "source": "NIFTY 50",
-   "price": 1446.1,
-   "pe": 21.5,
+   "price": 1443.1,
+   "pe": 21.4,
    "criteria": [
     {
      "key": "profit",
@@ -502,63 +501,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹392,921 cr",
+     "value": "₹390,593 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+24% 6m",
-     "ok": true
-    }
-   ],
-   "met": 3,
-   "known": 6,
-   "flagged": false,
-   "risks": []
-  },
-  {
-   "ticker": "HDFCLIFE",
-   "name": "HDFC Life Insurance",
-   "sector": "Financial Services",
-   "source": "NIFTY 50",
-   "price": 596.7,
-   "pe": 62.3,
-   "criteria": [
-    {
-     "key": "profit",
-     "label": "Profit growth",
-     "value": "+16%",
-     "ok": false
-    },
-    {
-     "key": "revenue",
-     "label": "Revenue growth",
-     "value": "+18%",
-     "ok": false
-    },
-    {
-     "key": "debt",
-     "label": "Debt / equity",
-     "value": "0.16",
-     "ok": true
-    },
-    {
-     "key": "insider",
-     "label": "Promoter / insider",
-     "value": "58%",
-     "ok": true
-    },
-    {
-     "key": "size",
-     "label": "Market cap",
-     "value": "₹128,234 cr",
-     "ok": false
-    },
-    {
-     "key": "trend",
-     "label": "Price trend",
-     "value": "+1% 6m",
+     "value": "+28% 6m",
      "ok": true
     }
    ],
@@ -572,8 +521,8 @@
    "name": "JSW Steel",
    "sector": "Metals & Mining",
    "source": "NIFTY 50",
-   "price": 1325.4,
-   "pe": 11.2,
+   "price": 1315.2,
+   "pe": 11.3,
    "criteria": [
     {
      "key": "profit",
@@ -602,13 +551,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹317,567 cr",
+     "value": "₹321,156 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+2% 6m",
+     "value": "+3% 6m",
      "ok": true
     }
    ],
@@ -622,8 +571,8 @@
    "name": "Maruti Suzuki",
    "sector": "Automobile",
    "source": "NIFTY 50",
-   "price": 13576.0,
-   "pe": 31.7,
+   "price": 13625.0,
+   "pe": 31.8,
    "criteria": [
     {
      "key": "profit",
@@ -652,13 +601,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹428,814 cr",
+     "value": "₹428,373 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+1% 6m",
+     "value": "+2% 6m",
      "ok": true
     }
    ],
@@ -672,7 +621,7 @@
    "name": "ONGC",
    "sector": "Oil Gas & Fuels",
    "source": "NIFTY 50",
-   "price": 217.0,
+   "price": 217.04,
    "pe": 5.5,
    "criteria": [
     {
@@ -702,7 +651,7 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹272,829 cr",
+     "value": "₹273,042 cr",
      "ok": false
     },
     {
@@ -722,8 +671,8 @@
    "name": "Sun Pharmaceutical",
    "sector": "Healthcare",
    "source": "NIFTY 50",
-   "price": 2170.8,
-   "pe": 45.2,
+   "price": 2150.0,
+   "pe": 47.0,
    "criteria": [
     {
      "key": "profit",
@@ -752,13 +701,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹518,256 cr",
+     "value": "₹515,857 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+19% 6m",
+     "value": "+15% 6m",
      "ok": true
     }
    ],
@@ -772,8 +721,8 @@
    "name": "Tata Consultancy Services",
    "sector": "Information Technology",
    "source": "NIFTY 50",
-   "price": 2540.0,
-   "pe": 17.3,
+   "price": 2533.0,
+   "pe": 17.8,
    "criteria": [
     {
      "key": "profit",
@@ -802,13 +751,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹909,479 cr",
+     "value": "₹916,462 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+15% 6m",
+     "value": "+19% 6m",
      "ok": true
     }
    ],
@@ -822,8 +771,8 @@
    "name": "Titan Company",
    "sector": "Consumer Durables",
    "source": "NIFTY 50",
-   "price": 4662.6,
-   "pe": 59.9,
+   "price": 4800.0,
+   "pe": 60.6,
    "criteria": [
     {
      "key": "profit",
@@ -852,13 +801,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹420,764 cr",
+     "value": "₹425,910 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+6% 6m",
+     "value": "+10% 6m",
      "ok": true
     }
    ],
@@ -872,8 +821,8 @@
    "name": "Trent",
    "sector": "Consumer Services",
    "source": "NIFTY 50",
-   "price": 3195.9,
-   "pe": 91.7,
+   "price": 3225.2,
+   "pe": 91.4,
    "criteria": [
     {
      "key": "profit",
@@ -902,7 +851,7 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹172,501 cr",
+     "value": "₹171,978 cr",
      "ok": false
     },
     {
@@ -916,7 +865,7 @@
    "known": 6,
    "flagged": false,
    "risks": [
-    "Very high P/E (92)"
+    "Very high P/E (91)"
    ]
   },
   {
@@ -924,8 +873,8 @@
    "name": "UltraTech Cement",
    "sector": "Construction Materials",
    "source": "NIFTY 50",
-   "price": 12119.0,
-   "pe": 39.9,
+   "price": 11844.0,
+   "pe": 40.1,
    "criteria": [
     {
      "key": "profit",
@@ -954,13 +903,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹346,702 cr",
+     "value": "₹348,290 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+6% 6m",
+     "value": "+4% 6m",
      "ok": true
     }
    ],
@@ -974,8 +923,8 @@
    "name": "Adani Enterprises",
    "sector": "Metals & Mining",
    "source": "NIFTY 50",
-   "price": 2385.8,
-   "pe": 48.6,
+   "price": 2268.3,
+   "pe": 48.4,
    "criteria": [
     {
      "key": "profit",
@@ -1004,13 +953,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹306,726 cr",
+     "value": "₹307,065 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-21% 6m",
+     "value": "-26% 6m",
      "ok": false
     }
    ],
@@ -1024,8 +973,8 @@
    "name": "Asian Paints",
    "sector": "Consumer Durables",
    "source": "NIFTY 50",
-   "price": 2536.7,
-   "pe": 50.5,
+   "price": 2485.0,
+   "pe": 49.2,
    "criteria": [
     {
      "key": "profit",
@@ -1054,13 +1003,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹244,408 cr",
+     "value": "₹238,178 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-8% 6m",
+     "value": "-7% 6m",
      "ok": false
     }
    ],
@@ -1074,8 +1023,8 @@
    "name": "Bajaj Finance",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 1088.0,
-   "pe": 31.2,
+   "price": 1067.7,
+   "pe": 30.7,
    "criteria": [
     {
      "key": "profit",
@@ -1104,63 +1053,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹687,678 cr",
+     "value": "₹676,714 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+13% 6m",
-     "ok": true
-    }
-   ],
-   "met": 2,
-   "known": 6,
-   "flagged": false,
-   "risks": []
-  },
-  {
-   "ticker": "BAJAJFINSV",
-   "name": "Bajaj Finserv",
-   "sector": "Financial Services",
-   "source": "NIFTY 50",
-   "price": 1860.1,
-   "pe": 27.7,
-   "criteria": [
-    {
-     "key": "profit",
-     "label": "Profit growth",
-     "value": "+23%",
-     "ok": false
-    },
-    {
-     "key": "revenue",
-     "label": "Revenue growth",
-     "value": "+17%",
-     "ok": false
-    },
-    {
-     "key": "debt",
-     "label": "Debt / equity",
-     "value": "2.82",
-     "ok": false
-    },
-    {
-     "key": "insider",
-     "label": "Promoter / insider",
-     "value": "64%",
-     "ok": true
-    },
-    {
-     "key": "size",
-     "label": "Market cap",
-     "value": "₹293,645 cr",
-     "ok": false
-    },
-    {
-     "key": "trend",
-     "label": "Price trend",
-     "value": "+5% 6m",
+     "value": "+10% 6m",
      "ok": true
     }
    ],
@@ -1174,7 +1073,7 @@
    "name": "Bharat Electronics",
    "sector": "Capital Goods",
    "source": "NIFTY 50",
-   "price": 419.2,
+   "price": 426.0,
    "pe": 48.7,
    "criteria": [
     {
@@ -1204,13 +1103,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹311,506 cr",
+     "value": "₹311,397 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-2% 6m",
+     "value": "-1% 6m",
      "ok": false
     }
    ],
@@ -1224,8 +1123,8 @@
    "name": "Bharti Airtel",
    "sector": "Telecommunication",
    "source": "NIFTY 50",
-   "price": 2002.4,
-   "pe": 40.4,
+   "price": 1990.0,
+   "pe": 39.9,
    "criteria": [
     {
      "key": "profit",
@@ -1254,13 +1153,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹1,258,434 cr",
+     "value": "₹1,241,650 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+7% 6m",
+     "value": "+4% 6m",
      "ok": true
     }
    ],
@@ -1274,8 +1173,8 @@
    "name": "Cipla",
    "sector": "Healthcare",
    "source": "NIFTY 50",
-   "price": 1589.5,
-   "pe": 40.7,
+   "price": 1513.4,
+   "pe": 42.2,
    "criteria": [
     {
      "key": "profit",
@@ -1304,13 +1203,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹123,252 cr",
+     "value": "₹122,266 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+17% 6m",
+     "value": "+7% 6m",
      "ok": true
     }
    ],
@@ -1324,8 +1223,8 @@
    "name": "Dr. Reddy's Laboratories",
    "sector": "Healthcare",
    "source": "NIFTY 50",
-   "price": 1385.7,
-   "pe": 39.5,
+   "price": 1321.2,
+   "pe": 39.3,
    "criteria": [
     {
      "key": "profit",
@@ -1354,13 +1253,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹110,631 cr",
+     "value": "₹110,147 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+9% 6m",
+     "value": "+2% 6m",
      "ok": true
     }
    ],
@@ -1374,8 +1273,8 @@
    "name": "HDFC Bank",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 876.45,
-   "pe": 19.0,
+   "price": 864.7,
+   "pe": 18.9,
    "criteria": [
     {
      "key": "profit",
@@ -1404,7 +1303,7 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹1,340,556 cr",
+     "value": "₹1,334,768 cr",
      "ok": false
     },
     {
@@ -1420,11 +1319,61 @@
    "risks": []
   },
   {
+   "ticker": "HDFCLIFE",
+   "name": "HDFC Life Insurance",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 587.5,
+   "pe": 62.0,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+16%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+18%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.16",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "58%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹127,625 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-2% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
    "ticker": "HINDALCO",
    "name": "Hindalco Industries",
    "sector": "Metals & Mining",
    "source": "NIFTY 50",
-   "price": 925.6,
+   "price": 921.5,
    "pe": 10.7,
    "criteria": [
     {
@@ -1454,13 +1403,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹204,225 cr",
+     "value": "₹204,558 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-8% 6m",
+     "value": "-9% 6m",
      "ok": false
     }
    ],
@@ -1474,8 +1423,8 @@
    "name": "Hindustan Unilever",
    "sector": "FMCG",
    "source": "NIFTY 50",
-   "price": 2177.6,
-   "pe": 48.3,
+   "price": 2152.5,
+   "pe": 47.8,
    "criteria": [
     {
      "key": "profit",
@@ -1504,13 +1453,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹511,107 cr",
+     "value": "₹505,750 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-2% 6m",
+     "value": "-1% 6m",
      "ok": false
     }
    ],
@@ -1524,8 +1473,8 @@
    "name": "ITC",
    "sector": "FMCG",
    "source": "NIFTY 50",
-   "price": 305.0,
-   "pe": 20.1,
+   "price": 301.9,
+   "pe": 20.2,
    "criteria": [
     {
      "key": "profit",
@@ -1554,13 +1503,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹377,242 cr",
+     "value": "₹378,370 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+5% 6m",
+     "value": "+4% 6m",
      "ok": true
     }
    ],
@@ -1574,7 +1523,7 @@
    "name": "InterGlobe Aviation",
    "sector": "Services",
    "source": "NIFTY 50",
-   "price": 5582.0,
+   "price": 5473.0,
    "pe": null,
    "criteria": [
     {
@@ -1604,13 +1553,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹214,407 cr",
+     "value": "₹211,623 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+11% 6m",
+     "value": "+9% 6m",
      "ok": true
     }
    ],
@@ -1626,8 +1575,8 @@
    "name": "Jio Financial Services",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 210.12,
-   "pe": 77.8,
+   "price": 201.78,
+   "pe": 76.7,
    "criteria": [
     {
      "key": "profit",
@@ -1656,13 +1605,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹140,147 cr",
+     "value": "₹138,283 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-14% 6m",
+     "value": "-17% 6m",
      "ok": false
     }
    ],
@@ -1676,8 +1625,8 @@
    "name": "Max Healthcare",
    "sector": "Healthcare",
    "source": "NIFTY 50",
-   "price": 1142.9,
-   "pe": 79.3,
+   "price": 1130.0,
+   "pe": 80.0,
    "criteria": [
     {
      "key": "profit",
@@ -1706,13 +1655,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹110,663 cr",
+     "value": "₹110,030 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+5% 6m",
+     "value": "+3% 6m",
      "ok": true
     }
    ],
@@ -1726,8 +1675,8 @@
    "name": "Nestle India",
    "sector": "FMCG",
    "source": "NIFTY 50",
-   "price": 1318.1,
-   "pe": 61.2,
+   "price": 1310.0,
+   "pe": 61.9,
    "criteria": [
     {
      "key": "profit",
@@ -1762,7 +1711,7 @@
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-6% 6m",
+     "value": "-7% 6m",
      "ok": false
     }
    ],
@@ -1776,7 +1725,7 @@
    "name": "Reliance Industries",
    "sector": "Oil Gas & Fuels",
    "source": "NIFTY 50",
-   "price": 1246.0,
+   "price": 1235.0,
    "pe": 20.4,
    "criteria": [
     {
@@ -1806,13 +1755,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹1,671,945 cr",
+     "value": "₹1,671,269 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-6% 6m",
+     "value": "-7% 6m",
      "ok": false
     }
    ],
@@ -1822,61 +1771,11 @@
    "risks": []
   },
   {
-   "ticker": "SBILIFE",
-   "name": "SBI Life Insurance",
-   "sector": "Financial Services",
-   "source": "NIFTY 50",
-   "price": 1809.7,
-   "pe": 67.7,
-   "criteria": [
-    {
-     "key": "profit",
-     "label": "Profit growth",
-     "value": "+11%",
-     "ok": false
-    },
-    {
-     "key": "revenue",
-     "label": "Revenue growth",
-     "value": "+6%",
-     "ok": false
-    },
-    {
-     "key": "debt",
-     "label": "Debt / equity",
-     "value": "n/a",
-     "ok": null
-    },
-    {
-     "key": "insider",
-     "label": "Promoter / insider",
-     "value": "59%",
-     "ok": true
-    },
-    {
-     "key": "size",
-     "label": "Market cap",
-     "value": "₹179,740 cr",
-     "ok": false
-    },
-    {
-     "key": "trend",
-     "label": "Price trend",
-     "value": "+0% 6m",
-     "ok": true
-    }
-   ],
-   "met": 2,
-   "known": 5,
-   "flagged": false,
-   "risks": []
-  },
-  {
    "ticker": "SHRIRAMFIN",
    "name": "Shriram Finance",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 889.0,
+   "price": 866.9,
    "pe": 14.4,
    "criteria": [
     {
@@ -1906,13 +1805,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹207,996 cr",
+     "value": "₹203,996 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-11% 6m",
+     "value": "-13% 6m",
      "ok": false
     }
    ],
@@ -1926,7 +1825,7 @@
    "name": "State Bank of India",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 1112.0,
+   "price": 1086.2,
    "pe": 11.1,
    "criteria": [
     {
@@ -1956,13 +1855,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹999,676 cr",
+     "value": "₹1,002,630 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+7% 6m",
+     "value": "+4% 6m",
      "ok": true
     }
    ],
@@ -1976,8 +1875,8 @@
    "name": "Tata Consumer Products",
    "sector": "FMCG",
    "source": "NIFTY 50",
-   "price": 1166.2,
-   "pe": 67.3,
+   "price": 1134.1,
+   "pe": 66.1,
    "criteria": [
     {
      "key": "profit",
@@ -2006,13 +1905,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹114,302 cr",
+     "value": "₹112,243 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+5% 6m",
+     "value": "+2% 6m",
      "ok": true
     }
    ],
@@ -2026,7 +1925,7 @@
    "name": "Tata Motors Passenger Vehicles",
    "sector": "Automobile",
    "source": "NIFTY 50",
-   "price": 257.1,
+   "price": 250.65,
    "pe": null,
    "criteria": [
     {
@@ -2056,13 +1955,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹92,500 cr",
+     "value": "₹92,316 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-29% 6m",
+     "value": "-31% 6m",
      "ok": false
     }
    ],
@@ -2078,8 +1977,8 @@
    "name": "Tech Mahindra",
    "sector": "Information Technology",
    "source": "NIFTY 50",
-   "price": 960.8,
-   "pe": 30.8,
+   "price": 950.75,
+   "pe": 30.7,
    "criteria": [
     {
      "key": "profit",
@@ -2108,13 +2007,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹177,839 cr",
+     "value": "₹177,512 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+33% 6m",
+     "value": "+32% 6m",
      "ok": true
     }
    ],
@@ -2128,8 +2027,8 @@
    "name": "Adani Ports and SEZ",
    "sector": "Services",
    "source": "NIFTY 50",
-   "price": 1825.4,
-   "pe": 30.4,
+   "price": 1817.9,
+   "pe": 30.3,
    "criteria": [
     {
      "key": "profit",
@@ -2158,7 +2057,7 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹418,445 cr",
+     "value": "₹418,837 cr",
      "ok": false
     },
     {
@@ -2178,8 +2077,8 @@
    "name": "Apollo Hospitals",
    "sector": "Healthcare",
    "source": "NIFTY 50",
-   "price": 9628.0,
-   "pe": 61.3,
+   "price": 9611.5,
+   "pe": 61.4,
    "criteria": [
     {
      "key": "profit",
@@ -2208,13 +2107,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹137,976 cr",
+     "value": "₹138,199 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+14% 6m",
+     "value": "+13% 6m",
      "ok": true
     }
    ],
@@ -2228,8 +2127,8 @@
    "name": "Ashok Leyland",
    "sector": "Automobile",
    "source": "Watchlist",
-   "price": 146.57,
-   "pe": 23.8,
+   "price": 142.0,
+   "pe": 23.4,
    "criteria": [
     {
      "key": "profit",
@@ -2258,13 +2157,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹84,613 cr",
+     "value": "₹83,409 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-7% 6m",
+     "value": "-10% 6m",
      "ok": false
     }
    ],
@@ -2278,8 +2177,8 @@
    "name": "Axis Bank",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 1405.4,
-   "pe": 14.5,
+   "price": 1395.0,
+   "pe": 14.6,
    "criteria": [
     {
      "key": "profit",
@@ -2308,7 +2207,7 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹433,929 cr",
+     "value": "₹434,708 cr",
      "ok": false
     },
     {
@@ -2324,11 +2223,61 @@
    "risks": []
   },
   {
+   "ticker": "BAJAJFINSV",
+   "name": "Bajaj Finserv",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1817.0,
+   "pe": 27.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+23%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+17%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "2.82",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "64%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹290,764 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+2% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
    "ticker": "CANBK",
    "name": "Canara Bank",
    "sector": "Financial Services",
    "source": "Watchlist",
-   "price": 129.55,
+   "price": 123.85,
    "pe": 5.3,
    "criteria": [
     {
@@ -2358,13 +2307,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹112,630 cr",
+     "value": "₹112,340 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-4% 6m",
+     "value": "-8% 6m",
      "ok": false
     }
    ],
@@ -2378,8 +2327,8 @@
    "name": "Grasim Industries",
    "sector": "Construction Materials",
    "source": "NIFTY 50",
-   "price": 3136.8,
-   "pe": 42.6,
+   "price": 3061.5,
+   "pe": 42.4,
    "criteria": [
     {
      "key": "profit",
@@ -2408,13 +2357,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹210,934 cr",
+     "value": "₹207,658 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-0% 6m",
+     "value": "-4% 6m",
      "ok": false
     }
    ],
@@ -2428,7 +2377,7 @@
    "name": "ICICI Bank",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 1636.3,
+   "price": 1620.0,
    "pe": 19.9,
    "criteria": [
     {
@@ -2458,13 +2407,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹1,167,496 cr",
+     "value": "₹1,164,333 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+22% 6m",
+     "value": "+20% 6m",
      "ok": true
     }
    ],
@@ -2478,8 +2427,8 @@
    "name": "Infosys",
    "sector": "Information Technology",
    "source": "NIFTY 50",
-   "price": 1098.9,
-   "pe": 14.8,
+   "price": 1118.1,
+   "pe": 14.9,
    "criteria": [
     {
      "key": "profit",
@@ -2508,13 +2457,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹451,649 cr",
+     "value": "₹452,904 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-3% 6m",
+     "value": "+5% 6m",
      "ok": false
     }
    ],
@@ -2528,8 +2477,8 @@
    "name": "Kotak Mahindra Bank",
    "sector": "Financial Services",
    "source": "NIFTY 50",
-   "price": 520.85,
-   "pe": 24.1,
+   "price": 514.25,
+   "pe": 23.8,
    "criteria": [
     {
      "key": "profit",
@@ -2558,13 +2507,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹519,400 cr",
+     "value": "₹511,689 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+29% 6m",
+     "value": "+28% 6m",
      "ok": true
     }
    ],
@@ -2578,7 +2527,7 @@
    "name": "Larsen & Toubro",
    "sector": "Construction",
    "source": "NIFTY 50",
-   "price": 4324.8,
+   "price": 4259.0,
    "pe": 32.8,
    "criteria": [
     {
@@ -2608,13 +2557,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹590,256 cr",
+     "value": "₹585,990 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+3% 6m",
+     "value": "+1% 6m",
      "ok": true
     }
    ],
@@ -2628,8 +2577,8 @@
    "name": "Mahindra & Mahindra",
    "sector": "Automobile",
    "source": "NIFTY 50",
-   "price": 3462.0,
-   "pe": 20.4,
+   "price": 3478.2,
+   "pe": 20.3,
    "criteria": [
     {
      "key": "profit",
@@ -2658,13 +2607,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹418,418 cr",
+     "value": "₹417,649 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "+10% 6m",
+     "value": "+14% 6m",
      "ok": true
     }
    ],
@@ -2678,7 +2627,7 @@
    "name": "NTPC",
    "sector": "Power",
    "source": "NIFTY 50",
-   "price": 322.55,
+   "price": 317.9,
    "pe": 10.6,
    "criteria": [
     {
@@ -2708,13 +2657,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹309,372 cr",
+     "value": "₹308,257 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-11% 6m",
+     "value": "-13% 6m",
      "ok": false
     }
    ],
@@ -2728,8 +2677,8 @@
    "name": "Power Grid Corporation",
    "sector": "Power",
    "source": "NIFTY 50",
-   "price": 266.4,
-   "pe": 15.3,
+   "price": 268.45,
+   "pe": 15.4,
    "criteria": [
     {
      "key": "profit",
@@ -2758,13 +2707,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹248,047 cr",
+     "value": "₹249,675 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-8% 6m",
+     "value": "-7% 6m",
      "ok": false
     }
    ],
@@ -2774,12 +2723,62 @@
    "risks": []
   },
   {
+   "ticker": "SBILIFE",
+   "name": "SBI Life Insurance",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1747.9,
+   "pe": 66.1,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+11%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+6%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "59%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹175,395 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-3% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
    "ticker": "TATASTEEL",
    "name": "Tata Steel",
    "sector": "Metals & Mining",
    "source": "NIFTY 50",
-   "price": 163.04,
-   "pe": 17.3,
+   "price": 159.6,
+   "pe": 17.2,
    "criteria": [
     {
      "key": "profit",
@@ -2808,13 +2807,13 @@
     {
      "key": "size",
      "label": "Market cap",
-     "value": "₹200,684 cr",
+     "value": "₹199,051 cr",
      "ok": false
     },
     {
      "key": "trend",
      "label": "Price trend",
-     "value": "-19% 6m",
+     "value": "-20% 6m",
      "ok": false
     }
    ],
