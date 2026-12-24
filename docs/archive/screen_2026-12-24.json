@@ -1,0 +1,2826 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "24 Dec 2026 23:27 IST",
+ "demo": false,
+ "thresholds": {
+  "profit": "≥ +50% vs same quarter last year",
+  "revenue": "≥ +30% vs same quarter last year",
+  "debt": "≤ 0.5",
+  "insider": "≥ 40% of shares",
+  "size": "≤ ₹10,000 crore",
+  "trend": "above 200-day average and up over 6 months",
+  "flag": "5 or more of 6, including profit growth"
+ },
+ "stocks": [
+  {
+   "ticker": "GROWW",
+   "name": "Billionbrains Garage Ventures (Groww)",
+   "sector": "Financial Services",
+   "source": "Watchlist",
+   "price": 239.82,
+   "pe": 56.0,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+54%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+45%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.01",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "41%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹148,486 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+20% 6m",
+     "ok": true
+    }
+   ],
+   "met": 5,
+   "known": 6,
+   "flagged": true,
+   "risks": []
+  },
+  {
+   "ticker": "CUPID",
+   "name": "Cupid Ltd",
+   "sector": "FMCG",
+   "source": "Watchlist",
+   "price": 405.35,
+   "pe": 343.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+133%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+123%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.20",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "64%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹54,506 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+126% 6m",
+     "ok": true
+    }
+   ],
+   "met": 5,
+   "known": 6,
+   "flagged": true,
+   "risks": [
+    "Very high P/E (344)"
+   ]
+  },
+  {
+   "ticker": "ETERNAL",
+   "name": "Eternal",
+   "sector": "Consumer Services",
+   "source": "NIFTY 50",
+   "price": 407.15,
+   "pe": 768.2,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+92%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+78%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.18",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "27%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹375,098 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+59% 6m",
+     "ok": true
+    }
+   ],
+   "met": 4,
+   "known": 6,
+   "flagged": false,
+   "risks": [
+    "Very high P/E (768)"
+   ]
+  },
+  {
+   "ticker": "SCI",
+   "name": "Shipping Corporation of India",
+   "sector": "Services",
+   "source": "Watchlist",
+   "price": 217.72,
+   "pe": 5.1,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+205%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+71%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.24",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "64%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹10,141 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-33% 6m",
+     "ok": false
+    }
+   ],
+   "met": 4,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "BSE",
+   "name": "BSE Ltd",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 4251.0,
+   "pe": 56.8,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+45%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+36%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.00",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "0%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹172,645 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+9% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "BAJAJ-AUTO",
+   "name": "Bajaj Auto",
+   "sector": "Automobile",
+   "source": "NIFTY 50",
+   "price": 10385.0,
+   "pe": 22.2,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+62%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+57%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.70",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "61%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹285,149 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+7% 6m",
+     "ok": false
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "COALINDIA",
+   "name": "Coal India",
+   "sector": "Oil Gas & Fuels",
+   "source": "NIFTY 50",
+   "price": 383.0,
+   "pe": 7.1,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+50%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+64%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.12",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "61%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹236,032 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-13% 6m",
+     "ok": false
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "EICHERMOT",
+   "name": "Eicher Motors",
+   "sector": "Automobile",
+   "source": "NIFTY 50",
+   "price": 8335.0,
+   "pe": 38.3,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+15%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+20%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.02",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "51%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹228,835 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+10% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "FEDERALBNK",
+   "name": "Federal Bank",
+   "sector": "Financial Services",
+   "source": "Watchlist",
+   "price": 341.1,
+   "pe": 16.7,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+51%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+36%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "11%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹84,285 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+5% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "HCLTECH",
+   "name": "HCL Technologies",
+   "sector": "Information Technology",
+   "source": "NIFTY 50",
+   "price": 1394.0,
+   "pe": 20.6,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+11%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+2%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.08",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "63%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹377,304 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+25% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "JSWSTEEL",
+   "name": "JSW Steel",
+   "sector": "Metals & Mining",
+   "source": "NIFTY 50",
+   "price": 1309.4,
+   "pe": 11.3,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+225%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+21%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.62",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "64%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹319,740 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+6% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "ONGC",
+   "name": "ONGC",
+   "sector": "Oil Gas & Fuels",
+   "source": "NIFTY 50",
+   "price": 216.54,
+   "pe": 5.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+55%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+26%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.42",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "69%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹272,413 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-10% 6m",
+     "ok": false
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "SUNPHARMA",
+   "name": "Sun Pharmaceutical",
+   "sector": "Healthcare",
+   "source": "NIFTY 50",
+   "price": 2130.5,
+   "pe": 46.8,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-36%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+12%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.04",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "56%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹511,178 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+14% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "TCS",
+   "name": "Tata Consultancy Services",
+   "sector": "Information Technology",
+   "source": "NIFTY 50",
+   "price": 2474.9,
+   "pe": 17.3,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+15%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+11%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.10",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "72%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹895,440 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+17% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "TITAN",
+   "name": "Titan Company",
+   "sector": "Consumer Durables",
+   "source": "NIFTY 50",
+   "price": 4776.0,
+   "pe": 60.3,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+114%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+10%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "2.19",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "61%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹423,780 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+10% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "ULTRACEMCO",
+   "name": "UltraTech Cement",
+   "sector": "Construction Materials",
+   "source": "NIFTY 50",
+   "price": 11797.0,
+   "pe": 39.9,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+21%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+19%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.38",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "61%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹346,908 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+3% 6m",
+     "ok": true
+    }
+   ],
+   "met": 3,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "ADANIENT",
+   "name": "Adani Enterprises",
+   "sector": "Metals & Mining",
+   "source": "NIFTY 50",
+   "price": 2286.8,
+   "pe": 48.7,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-53%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+75%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.14",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "75%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹309,569 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-26% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "ASIANPAINT",
+   "name": "Asian Paints",
+   "sector": "Consumer Durables",
+   "source": "NIFTY 50",
+   "price": 2470.0,
+   "pe": 48.9,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+8%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+17%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.21",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "48%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹236,741 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-7% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "BAJFINANCE",
+   "name": "Bajaj Finance",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1075.0,
+   "pe": 30.9,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+28%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+27%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "3.42",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "55%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹681,340 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+8% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "BEL",
+   "name": "Bharat Electronics",
+   "sector": "Capital Goods",
+   "source": "NIFTY 50",
+   "price": 412.4,
+   "pe": 47.1,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+20%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+26%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.00",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "54%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹301,455 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-0% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "BHARTIARTL",
+   "name": "Bharti Airtel",
+   "sector": "Telecommunication",
+   "source": "NIFTY 50",
+   "price": 1940.0,
+   "pe": 38.9,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+31%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+17%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.00",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "53%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹1,210,453 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+3% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "CIPLA",
+   "name": "Cipla",
+   "sector": "Healthcare",
+   "source": "NIFTY 50",
+   "price": 1536.6,
+   "pe": 42.9,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-35%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "-1%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.02",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "31%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹124,141 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+7% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "DRREDDY",
+   "name": "Dr. Reddy's Laboratories",
+   "sector": "Healthcare",
+   "source": "NIFTY 50",
+   "price": 1329.5,
+   "pe": 39.6,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-36%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "-2%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.19",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "31%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹110,839 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+0% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "HDFCBANK",
+   "name": "HDFC Bank",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 859.8,
+   "pe": 18.8,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+21%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+81%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "0%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹1,327,204 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+8% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "HDFCLIFE",
+   "name": "HDFC Life Insurance",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 583.15,
+   "pe": 61.6,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+16%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+18%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.16",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "58%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹126,680 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-1% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "HINDALCO",
+   "name": "Hindalco Industries",
+   "sector": "Metals & Mining",
+   "source": "NIFTY 50",
+   "price": 919.55,
+   "pe": 10.7,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+59%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+39%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.74",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "38%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹204,125 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-6% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "HINDUNILVR",
+   "name": "Hindustan Unilever",
+   "sector": "FMCG",
+   "source": "NIFTY 50",
+   "price": 2125.0,
+   "pe": 47.2,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+4%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+12%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.03",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "62%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹499,288 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-2% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "ITC",
+   "name": "ITC",
+   "sector": "FMCG",
+   "source": "NIFTY 50",
+   "price": 296.5,
+   "pe": 19.8,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-19%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+4%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.01",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "27%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹371,603 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+2% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "INDIGO",
+   "name": "InterGlobe Aviation",
+   "sector": "Services",
+   "source": "NIFTY 50",
+   "price": 5300.0,
+   "pe": null,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+26%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "17.39",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "42%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹204,934 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+2% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 5,
+   "flagged": false,
+   "risks": [
+    "P/E not available (may be loss-making)"
+   ]
+  },
+  {
+   "ticker": "JIOFIN",
+   "name": "Jio Financial Services",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 203.1,
+   "pe": 77.2,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-51%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+27%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.32",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "52%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹139,187 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-15% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "MARUTI",
+   "name": "Maruti Suzuki",
+   "sector": "Automobile",
+   "source": "NIFTY 50",
+   "price": 13231.0,
+   "pe": 30.9,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-26%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+26%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.00",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "62%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹415,986 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-0% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "MAXHEALTH",
+   "name": "Max Healthcare",
+   "sector": "Healthcare",
+   "source": "NIFTY 50",
+   "price": 1095.2,
+   "pe": 77.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-16%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+20%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.33",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "28%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹106,641 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+1% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "NESTLEIND",
+   "name": "Nestle India",
+   "sector": "FMCG",
+   "source": "NIFTY 50",
+   "price": 1281.5,
+   "pe": 60.6,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+36%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+20%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.08",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "63%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹247,113 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-7% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "RELIANCE",
+   "name": "Reliance Industries",
+   "sector": "Oil Gas & Fuels",
+   "source": "NIFTY 50",
+   "price": 1228.8,
+   "pe": 20.3,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+41%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+30%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.44",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "52%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹1,662,878 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-6% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "SHRIRAMFIN",
+   "name": "Shriram Finance",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 872.3,
+   "pe": 14.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+59%",
+     "ok": true
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+38%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.46",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "22%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹205,267 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-14% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "SBIN",
+   "name": "State Bank of India",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1092.0,
+   "pe": 11.1,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+20%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+8%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "57%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹1,007,983 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+6% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "TATACONSUM",
+   "name": "Tata Consumer Products",
+   "sector": "FMCG",
+   "source": "NIFTY 50",
+   "price": 1140.0,
+   "pe": 66.4,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+16%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+14%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.11",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "37%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹112,827 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+4% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "TMPV",
+   "name": "Tata Motors Passenger Vehicles",
+   "sector": "Automobile",
+   "source": "NIFTY 50",
+   "price": 249.75,
+   "pe": null,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+34%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.78",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "44%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹91,984 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-29% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 5,
+   "flagged": false,
+   "risks": [
+    "P/E not available (may be loss-making)"
+   ]
+  },
+  {
+   "ticker": "TECHM",
+   "name": "Tech Mahindra",
+   "sector": "Information Technology",
+   "source": "NIFTY 50",
+   "price": 890.7,
+   "pe": 28.8,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+33%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+16%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.07",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "37%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹166,300 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+22% 6m",
+     "ok": true
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "TRENT",
+   "name": "Trent",
+   "sector": "Consumer Services",
+   "source": "NIFTY 50",
+   "price": 3211.0,
+   "pe": 91.0,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+23%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+22%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.29",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "42%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹171,221 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-1% 6m",
+     "ok": false
+    }
+   ],
+   "met": 2,
+   "known": 6,
+   "flagged": false,
+   "risks": [
+    "Very high P/E (91)"
+   ]
+  },
+  {
+   "ticker": "ADANIPORTS",
+   "name": "Adani Ports and SEZ",
+   "sector": "Services",
+   "source": "NIFTY 50",
+   "price": 1797.3,
+   "pe": 30.0,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+16%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+24%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.63",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "66%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹414,091 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-1% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "APOLLOHOSP",
+   "name": "Apollo Hospitals",
+   "sector": "Healthcare",
+   "source": "NIFTY 50",
+   "price": 9457.5,
+   "pe": 60.4,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+32%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+21%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.73",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "28%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹135,984 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+10% 6m",
+     "ok": true
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "ASHOKLEY",
+   "name": "Ashok Leyland",
+   "sector": "Automobile",
+   "source": "Watchlist",
+   "price": 140.51,
+   "pe": 23.2,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+12%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+35%",
+     "ok": true
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "3.77",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "37%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹82,534 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-9% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "AXISBANK",
+   "name": "Axis Bank",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1393.3,
+   "pe": 14.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+39%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+21%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "4%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹434,178 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+1% 6m",
+     "ok": true
+    }
+   ],
+   "met": 1,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "BAJAJFINSV",
+   "name": "Bajaj Finserv",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1823.7,
+   "pe": 27.6,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+23%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+17%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "2.82",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "64%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹291,837 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+2% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "CANBK",
+   "name": "Canara Bank",
+   "sector": "Financial Services",
+   "source": "Watchlist",
+   "price": 123.74,
+   "pe": 5.3,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+11%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "-13%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "64%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹112,240 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-5% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "GRASIM",
+   "name": "Grasim Industries",
+   "sector": "Construction Materials",
+   "source": "NIFTY 50",
+   "price": 3123.4,
+   "pe": 43.2,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+26%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.44",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "50%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹211,857 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-0% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "ICICIBANK",
+   "name": "ICICI Bank",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1630.0,
+   "pe": 20.0,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+22%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+16%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "4%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹1,171,520 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+19% 6m",
+     "ok": true
+    }
+   ],
+   "met": 1,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "INFY",
+   "name": "Infosys",
+   "sector": "Information Technology",
+   "source": "NIFTY 50",
+   "price": 1083.5,
+   "pe": 14.4,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "-3%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+1%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.09",
+     "ok": true
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "16%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹438,889 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+3% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "KOTAKBANK",
+   "name": "Kotak Mahindra Bank",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 510.0,
+   "pe": 23.6,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+26%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+21%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "28%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹507,460 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+26% 6m",
+     "ok": true
+    }
+   ],
+   "met": 1,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "LT",
+   "name": "Larsen & Toubro",
+   "sector": "Construction",
+   "source": "NIFTY 50",
+   "price": 4220.0,
+   "pe": 32.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+32%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+17%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.05",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "18%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹580,624 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+1% 6m",
+     "ok": true
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "M&M",
+   "name": "Mahindra & Mahindra",
+   "sector": "Automobile",
+   "source": "NIFTY 50",
+   "price": 3442.0,
+   "pe": 20.1,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+25%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+26%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.33",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "25%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹413,302 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "+12% 6m",
+     "ok": true
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "NTPC",
+   "name": "NTPC",
+   "sector": "Power",
+   "source": "NIFTY 50",
+   "price": 316.2,
+   "pe": 10.5,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+39%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+21%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.26",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "54%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹306,609 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-11% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "POWERGRID",
+   "name": "Power Grid Corporation",
+   "sector": "Power",
+   "source": "NIFTY 50",
+   "price": 267.8,
+   "pe": 15.4,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+8%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+3%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "1.46",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "53%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹249,070 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-8% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "SBILIFE",
+   "name": "SBI Life Insurance",
+   "sector": "Financial Services",
+   "source": "NIFTY 50",
+   "price": 1739.5,
+   "pe": 65.7,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+11%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+6%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "n/a",
+     "ok": null
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "59%",
+     "ok": true
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹174,552 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-2% 6m",
+     "ok": false
+    }
+   ],
+   "met": 1,
+   "known": 5,
+   "flagged": false,
+   "risks": []
+  },
+  {
+   "ticker": "TATASTEEL",
+   "name": "Tata Steel",
+   "sector": "Metals & Mining",
+   "source": "NIFTY 50",
+   "price": 158.41,
+   "pe": 17.0,
+   "criteria": [
+    {
+     "key": "profit",
+     "label": "Profit growth",
+     "value": "+18%",
+     "ok": false
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue growth",
+     "value": "+12%",
+     "ok": false
+    },
+    {
+     "key": "debt",
+     "label": "Debt / equity",
+     "value": "0.97",
+     "ok": false
+    },
+    {
+     "key": "insider",
+     "label": "Promoter / insider",
+     "value": "36%",
+     "ok": false
+    },
+    {
+     "key": "size",
+     "label": "Market cap",
+     "value": "₹197,566 cr",
+     "ok": false
+    },
+    {
+     "key": "trend",
+     "label": "Price trend",
+     "value": "-17% 6m",
+     "ok": false
+    }
+   ],
+   "met": 0,
+   "known": 6,
+   "flagged": false,
+   "risks": []
+  }
+ ]
+}
